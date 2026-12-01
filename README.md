@@ -140,3 +140,17 @@ If anyone wants to help add NXDN or another mode, I will take Pull Requests.
 
 
 <img width="4000" height="2000" alt="image" src="https://github.com/user-attachments/assets/db6bd1b4-56ba-490a-aeb3-a753ee28d43b" />
+
+## Support development
+
+If you find this project useful and would like to support my continued amateur radio software and firmware development, voluntary contributions are appreciated. Support is entirely optional.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/mjwgeek)
+
+## Other amateur radio projects
+
+- [PocketCHIRP](https://pocketchirp.com) — Android amateur radio programming software.
+- [DVMEGA-Multimode](https://github.com/mjwgeek/DVMEGA-Multimode) — Six-mode firmware for the original UHF DVMEGA GPIO hotspot.
+- [My other GitHub projects](https://github.com/mjwgeek).
+
+73 de WG5EEK
